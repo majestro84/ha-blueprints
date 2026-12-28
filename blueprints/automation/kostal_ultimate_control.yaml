@@ -120,7 +120,7 @@ variables:
   current_soc: "{{ states(v_battery_soc) | float(0) }}"
   current_lock_val: "{{ states(v_ent_min_home_consumption) | float(0) }}"
   current_grid: "{{ (states(v_grid_import) | float(0)) - (states(v_grid_export) | float(0)) }}"
-  wb_charging: "{{ states(v_wallbox_status) == 'Ladend' }}"
+  wb_charging: "{{ states(v_wallbox_status) == 'charging' }}"
   is_winter_mode: "{{ fc1 < v_fc_limit and is_state(v_season, 'winter') }}"
 
   target_lock: >
