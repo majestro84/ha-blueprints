@@ -125,7 +125,7 @@ Um die Automation zu Debuggen in den Entwicklerwerkzeugen - Template in HA hier 
 {% set fc0 = states("sensor.none_prognose_heute") | float(0) %}
 {% set v_fc_limit = 10 %}
 {% set current_lock_val = states("number.wr_1_battery_min_home_consumption") | float(0) %}
-{% set wb_charging = states("sensor.enector_status") == 'Ladend' %}
+{% set wb_charging = states("sensor.enector_status") == 'charging' %}
 {% set current_soc = states("sensor.wr_1_battery_soc") | float(0) %}
 {% set current_season = states("sensor.season") %}
 {% set is_winter = current_season == 'winter' %}
